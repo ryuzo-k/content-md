@@ -83,3 +83,4 @@
   - ボトムズ
   - 攻殻機動隊　Netflix
 - [farza](https://farza.com/content)
+- [YouTube Music](https://music.youtube.com/watch?v=6_w-CTxv2pU&si=7c2gtI30T6bepwct&drli=1)

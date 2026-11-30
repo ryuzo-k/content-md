@@ -61,3 +61,4 @@
 - [Emil Kowalski (@emilkowalski) on X](https://x.com/emilkowalski/status/2127373850170020019)
 - en.wikipedia.org/wiki/Base_rate_fallacy
 - [Hamming, "You and Your Research" (June 6, 1995)](https://youtube.com/watch?v=a1zDuOPkMSw)
+- [Jesse Zhang (@thejessezhang) on X](https://x.com/thejessezhang/status/2127434983081980359)

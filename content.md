@@ -60,3 +60,4 @@
 - [making movies on the new iPhone 18 Pro #iphone18pro #shortfilm #shotoniphone](https://youtube.com/shorts/E5FB4V9ldFw?si=pTH4cwWgI4wQ94yi)
 - [Emil Kowalski (@emilkowalski) on X](https://x.com/emilkowalski/status/2127373850170020019)
 - en.wikipedia.org/wiki/Base_rate_fallacy
+- [Hamming, "You and Your Research" (June 6, 1995)](https://youtube.com/watch?v=a1zDuOPkMSw)

@@ -65,3 +65,4 @@
 - やあ、メッセージを観ているよ。Prime Videoを今すぐチェックする
 - [Watch Arrival | Prime Video](https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.4674a1b7-e1f6-4b18-a463-88f41059d107&territory=JP&ref_=share_ios_movie&r=web)
   よかった！
+- [truffle (@itsalltruffles) on X](https://x.com/itsalltruffles/status/2127462674107859063?a=XUnfe__gjPrOkycTlWs&s=10)

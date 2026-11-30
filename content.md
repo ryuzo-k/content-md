@@ -63,4 +63,5 @@
 - [Hamming, "You and Your Research" (June 6, 1995)](https://youtube.com/watch?v=a1zDuOPkMSw)
 - [Jesse Zhang (@thejessezhang) on X](https://x.com/thejessezhang/status/2127434983081980359)
 - やあ、メッセージを観ているよ。Prime Videoを今すぐチェックする
-- よかった！
+- [Watch Arrival | Prime Video](https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.4674a1b7-e1f6-4b18-a463-88f41059d107&territory=JP&ref_=share_ios_movie&r=web)
+  よかった！

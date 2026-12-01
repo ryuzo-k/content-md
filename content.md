@@ -68,3 +68,4 @@
 - [truffle (@itsalltruffles) on X](https://x.com/itsalltruffles/status/2127462674107859063?a=XUnfe__gjPrOkycTlWs&s=10)
   アニメーション形式として良さそう
 - [AI Tracker Bot (@aitrackerbot) on X](https://x.com/aitrackerbot/status/2127586476217033116)
+- [tina (@html_tina) on X](https://x.com/html_tina/status/2127501616366399728)

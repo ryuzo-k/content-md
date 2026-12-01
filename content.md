@@ -80,3 +80,4 @@
 - [Dario Amodei — We Must Pace the Frontier, Part 2](https://darioamodei.com/post/we-must-pace-the-frontier-part-2)
 - [Emil Kowalski: As I’m starting to make more videos for AI for UI, I wanted to spend some time on the video player.](https://x.com/emilkowalski/status/2127765095212052777)
 - [SpAItial AI: Introducing Echo-3 Mesh.](https://x.com/SpAItial_AI/status/2127764790521303360)
+- [Matthias Niessner: Introducing Echo-3 Mesh, our new frontier model that 3D reconstructs real spaces at unprecedented fidelity.](https://x.com/MattNiessner/status/2127765099603702247)

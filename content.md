@@ -3,7 +3,7 @@
 - [6 Easy Ways to Film Yourself AND Still Look Cinematic](https://www.youtube.com/watch?v=LplNh5pUlZc)
 - [How To Film Like a PRO!](https://www.youtube.com/watch?v=YxnQaGiHlF4)
 - [Nat Friedman](https://nat.org/)
-- [Elon Musk (@elonmusk) on X](https://x.com/elonmusk/status/2124619599882920139?a=aCfBLZP4Y34ZXcAPd5I&s=10)
+- [Elon Musk: Consciousness is either an illusion or ubiquitous on a gradient.](https://x.com/elonmusk/status/2124619599882920139?a=aCfBLZP4Y34ZXcAPd5I&s=10)
 - [Why You Avoid the Things You Actually Love Doing](https://youtu.be/QP6H9t17KBc)
   - 思考可視化の若干つまらん？いや参考になる？コンテンツ
 - [Tokyo](https://youtu.be/fDLLv5aTO3k)
@@ -13,24 +13,24 @@
   子供の頃に、伝えるべきは、全ては理解しないかもだが、全て本気でやる。そうしないといい経験データが取れない
   と。
   まあ無限の通りがあるから怖いけど
-- [Emil Kowalski (@emilkowalski) on X](https://x.com/emilkowalski/status/2124828365823615017?a=CTqbPl69CIvP19qVB_8&s=10)
+- [Emil Kowalski: A good design system makes it harder for both humans and AI agents to make bad decisions.](https://x.com/emilkowalski/status/2124828365823615017?a=CTqbPl69CIvP19qVB_8&s=10)
 - [Rick Rubin Shares His Secrets for Creativity](https://youtube.com/watch?v=36L9cYkHyZM)
-- [Shridhar (@shridharathi) on X](https://x.com/shridharathi/status/2124872477985644633)
-- [David Hill (@iamdavidhill) on X](https://x.com/iamdavidhill/status/2124986830236106897)
-- [Roland Graser (@roland_graser) on X](https://x.com/roland_graser/status/2124931736790520270)
-- [Ian Curtis (@XRarchitect) on X](https://x.com/XRarchitect/status/2124960145558188152)
-- [Bailey Pumfleet (@pumfleet) on X](https://x.com/pumfleet/status/2124858193582895221)
-- [Mastery Mindset (@_masterymindset) on X](https://x.com/_masterymindset/status/2123151760843800814)
+- [Shridhar: I used /swarm + Gemini 4 Neon to recreate Mexico City in Blender](https://x.com/shridharathi/status/2124872477985644633)
+- [David Hill: the engine gives us absolute control over everything](https://x.com/iamdavidhill/status/2124986830236106897)
+- [Roland Graser: tons of people are building brain emulation foundation models now](https://x.com/roland_graser/status/2124931736790520270)
+- [Ian Curtis: so cool that you can create this from just 20 input images.](https://x.com/XRarchitect/status/2124960145558188152)
+- [Bailey Pumfleet: I started @calcom at 17, growing up in a working-class family.](https://x.com/pumfleet/status/2124858193582895221)
+- [Mastery Mindset: She literally tells how to become charismatic as f* ck.](https://x.com/_masterymindset/status/2123151760843800814)
 - [How to never procrastinate](https://youtube.com/watch?v=wUrtcsDTDek)
-- [Google DeepMind (@GoogleDeepMind) on X](https://x.com/GoogleDeepMind/status/2125286866496671873)
-- [Amanda Askell (@AmandaAskell) on X](https://x.com/AmandaAskell/status/1917644154966007956)
+- [Google DeepMind: Neuroscience has long inspired artificial intelligence. Now, we're using AI to better understand our brains.](https://x.com/GoogleDeepMind/status/2125286866496671873)
+- [Amanda Askell: System 1 = fast, implicit reasoning](https://x.com/AmandaAskell/status/1917644154966007956)
 - [The Art of Becoming Dangerously Self-Educated](https://youtube.com/watch?v=cjODOqTJSbM)
 - [Heirloom Hardware — Modem](https://modemworks.com/projects/heirloom-hardware/)
 - （そう、文字も思考の記録としての役割がもちろんある）
 - [Gawx Art: The Ultimate Video Breakdown](https://youtube.com/watch?v=qPIz0V25jpM&si=F0BjMGcgrB6BBBAZ)
 - 俺が学習するべきモノ
   俺の思想から考えて、これを知ったら多分ドンピシャで、今後学ぶのを偶然ではなく今からできるモノ
-- [novia (@noviachao) on X](https://x.com/noviachao/status/2125349990004625804)
+- [novia: you shouldn't need the right word to find the right image](https://x.com/noviachao/status/2125349990004625804)
 - [Back to Basics](https://gobacktobasics.com)
 - [STUTS 10th Anniversary Station](https://www.youtube.com/live/7my-fjhWizI?si=1pl8jN4i-6pvWc40)
   プー　　記憶の音
@@ -39,7 +39,7 @@
 - ["Got any hobbies?"](https://youtu.be/NFm2Xjx61Q8)
 - [iPhone Filmmaking Gear I Use to Make Short Films](https://youtu.be/Ut_EeTRzkn4)
 - [life is art](https://youtube.com/watch?v=_lgqofIJIws)
-- [will depue (@willdepue) on X](https://x.com/willdepue/status/2126591692891414572)
+- [will depue: these probably exist for humans too](https://x.com/willdepue/status/2126591692891414572)
 - - プロジェクトへいるメアリー
   - オデッセイ
   - ゴジラ-0
@@ -58,14 +58,14 @@
 - [farza](https://farza.com/content)
 - [YouTube Music](https://music.youtube.com/watch?v=6_w-CTxv2pU&si=7c2gtI30T6bepwct&drli=1)
 - [making movies on the new iPhone 18 Pro #iphone18pro #shortfilm #shotoniphone](https://youtube.com/shorts/E5FB4V9ldFw?si=pTH4cwWgI4wQ94yi)
-- [Emil Kowalski (@emilkowalski) on X](https://x.com/emilkowalski/status/2127373850170020019)
+- [Emil Kowalski: Just released workflows for my skills.](https://x.com/emilkowalski/status/2127373850170020019)
 - en.wikipedia.org/wiki/Base_rate_fallacy
 - [Hamming, "You and Your Research" (June 6, 1995)](https://youtube.com/watch?v=a1zDuOPkMSw)
-- [Jesse Zhang (@thejessezhang) on X](https://x.com/thejessezhang/status/2127434983081980359)
+- [Jesse Zhang: 10 learnings from building Decagon](https://x.com/thejessezhang/status/2127434983081980359)
 - やあ、メッセージを観ているよ。Prime Videoを今すぐチェックする
 - [Watch Arrival | Prime Video](https://watch.amazon.co.jp/detail?gti=amzn1.dv.gti.4674a1b7-e1f6-4b18-a463-88f41059d107&territory=JP&ref_=share_ios_movie&r=web)
   よかった！
-- [truffle (@itsalltruffles) on X](https://x.com/itsalltruffles/status/2127462674107859063?a=XUnfe__gjPrOkycTlWs&s=10)
+- [truffle: Truffle¹: A computer shaped by you](https://x.com/itsalltruffles/status/2127462674107859063?a=XUnfe__gjPrOkycTlWs&s=10)
   アニメーション形式として良さそう
-- [AI Tracker Bot (@aitrackerbot) on X](https://x.com/aitrackerbot/status/2127586476217033116)
-- [tina (@html_tina) on X](https://x.com/html_tina/status/2127501616366399728)
+- [AI Tracker Bot: Baidu just dropped Unlimited-SVG (MIT license), a tiny 3.34B total / 0.5B active MoE model that converts any image into…](https://x.com/aitrackerbot/status/2127586476217033116)
+- [tina: testing @GoogleDeepMind's gemini neon 4 with cartography imagery](https://x.com/html_tina/status/2127501616366399728)

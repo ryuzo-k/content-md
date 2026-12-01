@@ -79,3 +79,4 @@
 - ja.wikipedia.org/wiki/ミメーシス
 - [Dario Amodei — We Must Pace the Frontier, Part 2](https://darioamodei.com/post/we-must-pace-the-frontier-part-2)
 - [Emil Kowalski: As I’m starting to make more videos for AI for UI, I wanted to spend some time on the video player.](https://x.com/emilkowalski/status/2127765095212052777)
+- [SpAItial AI: Introducing Echo-3 Mesh.](https://x.com/SpAItial_AI/status/2127764790521303360)

@@ -77,3 +77,4 @@
   宗教やエンタメが発生しそうだと思っていたんやそこには。
   宗教については気になるね。なんで宗教にハマるのか
 - ja.wikipedia.org/wiki/ミメーシス
+- [Dario Amodei — We Must Pace the Frontier, Part 2](https://darioamodei.com/post/we-must-pace-the-frontier-part-2)

@@ -71,3 +71,4 @@
 - [tina: testing @GoogleDeepMind's gemini neon 4 with cartography imagery](https://x.com/html_tina/status/2127501616366399728)
 - [a film about growing up](https://youtube.com/watch?v=yH82-yUl9kQ)
 - [Brent Liang: situation detected](https://x.com/liangsays/status/2127416048676647211)
+- [The Egg - A Short Story](https://youtu.be/h6fcK_fRYaI)

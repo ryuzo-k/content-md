@@ -72,3 +72,7 @@
 - [a film about growing up](https://youtube.com/watch?v=yH82-yUl9kQ)
 - [Brent Liang: situation detected](https://x.com/liangsays/status/2127416048676647211)
 - [The Egg - A Short Story](https://youtu.be/h6fcK_fRYaI)
+  よかった
+  うーむ、まあ、神の領域の話かぁ
+  宗教やエンタメが発生しそうだと思っていたんやそこには。
+  宗教については気になるね。なんで宗教にハマるのか

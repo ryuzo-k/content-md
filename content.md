@@ -148,3 +148,4 @@
 - [Fin Moorhouse: I think it's easy to underrate the extent to which smart people working in AI (including decision-makers at AI…](https://x.com/finmoorhouse/status/2126741760735138163)
 - [Dwarkesh Patel: I’ve been thinking about why writing is so painfully slow.](https://x.com/dwarkesh_sp/status/2127492331205234698)
 - [Y Combinator: "Startups are in the perfect position. They've got nothing to lose. They're these little mosquitoes whizzing around…](https://x.com/ycombinator/status/2127832975723356402)
+- [How AI is being used in medical research](https://www.youtube.com/watch?v=WPWZ8tqrd3Y)

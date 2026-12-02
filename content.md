@@ -146,3 +146,4 @@
   私の意識は、これらの微小な葉の位置に符号化されていると言えるかもしれないが、より正確には、これらの葉を動かす刻々と変化する空気の流れのパターンの中に符号化されていると言うべきだった。これらの金箔の揺らぎを眺めながら、私は悟った。空気は、これまで私たちがずっと想定していたように、思考を実現するエンジンに単に動力を供給しているだけではない。空気こそが、私たちの思考の媒体そのものなのだ。私たちの存在のすべては、空気の流れのパターンに過ぎないのだ。
 - [Emil Kowalski: I hate layout shift, so here’s a good prompt I run often:](https://x.com/emilkowalski/status/2127799873571336547)
 - [Fin Moorhouse: I think it's easy to underrate the extent to which smart people working in AI (including decision-makers at AI…](https://x.com/finmoorhouse/status/2126741760735138163)
+- [Dwarkesh Patel: I’ve been thinking about why writing is so painfully slow.](https://x.com/dwarkesh_sp/status/2127492331205234698)

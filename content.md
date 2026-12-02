@@ -151,3 +151,4 @@
 - [How AI is being used in medical research](https://www.youtube.com/watch?v=WPWZ8tqrd3Y)
   いい動画。
   あと内容もおもろいねwww病気とSI
+- [Optimistic Nihilism](https://youtube.com/watch?v=MBRqu0YOH14)

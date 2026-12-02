@@ -153,3 +153,4 @@
   あと内容もおもろいねwww病気とSI
 - [Optimistic Nihilism](https://youtube.com/watch?v=MBRqu0YOH14)
 - [Chris Nicholas: Experimenting more with @vercel's UI SDK.](https://x.com/ctnicholasdev/status/2127803504937078953)
+  ふーむ

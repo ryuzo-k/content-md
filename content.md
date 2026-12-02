@@ -94,3 +94,4 @@
 - [F.E.N.I.: Apple Depth Pro 2を使って深度マップを作成し、それに沿ってカメラレンズのシミュレーションをすることでスマホとは思えない画像を作れるようになった](https://x.com/1umsensor/status/2127771192794976368)
 - [fal: Unreal Engine 5.9 and Claude Opus 5.5 are a powerful combo that allow you to rapid prototype game mechanics like this…](https://x.com/fal/status/2127882554216706405)
 - [dar sleeper: This is one of the best launch videos I’ve seen in a while and it probably cost them like 100 bucks if they owned…](https://x.com/radbackwards/status/2128173260831588617)
+- [Abstract: The Art of Design | Christoph Niemann: Illustration | FULL EPISODE | Netflix](https://youtu.be/q_k8fVNzbGU)

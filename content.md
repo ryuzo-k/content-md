@@ -155,3 +155,4 @@
 - [Chris Nicholas: Experimenting more with @vercel's UI SDK.](https://x.com/ctnicholasdev/status/2127803504937078953)
   ふーむ
 - [F.E.N.I.: Apple Depth Pro 2を使って深度マップを作成し、それに沿ってカメラレンズのシミュレーションをすることでスマホとは思えない画像を作れるようになった](https://x.com/1umsensor/status/2127771192794976368)
+- [fal: Unreal Engine 5.9 and Claude Opus 5.5 are a powerful combo that allow you to rapid prototype game mechanics like this…](https://x.com/fal/status/2127882554216706405)

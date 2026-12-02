@@ -154,3 +154,4 @@
 - [Optimistic Nihilism](https://youtube.com/watch?v=MBRqu0YOH14)
 - [Chris Nicholas: Experimenting more with @vercel's UI SDK.](https://x.com/ctnicholasdev/status/2127803504937078953)
   ふーむ
+- [F.E.N.I.: Apple Depth Pro 2を使って深度マップを作成し、それに沿ってカメラレンズのシミュレーションをすることでスマホとは思えない画像を作れるようになった](https://x.com/1umsensor/status/2127771192794976368)

@@ -98,3 +98,4 @@
   おもろい
 - [Cloudflare: Joint statement from Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle on transition to…](https://x.com/Cloudflare/status/2128331729010115041)
 - [Matt DesLauriers: @GaloAndStuff Just JS and WebGPU!](https://x.com/mattdesl/status/2128167966017831187)
+- [Mark Zuckerberg: It's been just over a year since we started Meta Superintelligence Labs. Muse Spark was our first family of models, and…](https://x.com/finkd/status/2109689307288240154)

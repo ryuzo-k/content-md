@@ -100,3 +100,4 @@
 - [Matt DesLauriers: @GaloAndStuff Just JS and WebGPU!](https://x.com/mattdesl/status/2128167966017831187)
 - [Mark Zuckerberg: It's been just over a year since we started Meta Superintelligence Labs. Muse Spark was our first family of models, and…](https://x.com/finkd/status/2109689307288240154)
   いい感じの動画だね
+- [Rahul Chhabra: today we launched BrainLLM.](https://x.com/rahulchhabra07/status/2128574039757365249)

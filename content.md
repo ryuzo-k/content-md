@@ -96,3 +96,4 @@
 - [dar sleeper: This is one of the best launch videos I’ve seen in a while and it probably cost them like 100 bucks if they owned…](https://x.com/radbackwards/status/2128173260831588617)
 - [Abstract: The Art of Design | Christoph Niemann: Illustration | FULL EPISODE | Netflix](https://youtu.be/q_k8fVNzbGU)
   おもろい
+- [Cloudflare: Joint statement from Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle on transition to…](https://x.com/Cloudflare/status/2128331729010115041)

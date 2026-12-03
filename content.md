@@ -97,3 +97,4 @@
 - [Abstract: The Art of Design | Christoph Niemann: Illustration | FULL EPISODE | Netflix](https://youtu.be/q_k8fVNzbGU)
   おもろい
 - [Cloudflare: Joint statement from Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle on transition to…](https://x.com/Cloudflare/status/2128331729010115041)
+- [Matt DesLauriers: @GaloAndStuff Just JS and WebGPU!](https://x.com/mattdesl/status/2128167966017831187)

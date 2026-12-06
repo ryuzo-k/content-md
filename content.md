@@ -111,3 +111,4 @@
 - [Personal Content Feed](https://ryuzokijima.com/personal-content-feed)
 - [How Language Shapes the Way We Think | Lera Boroditsky | TED](https://youtube.com/watch?v=RKK7wGAYP6k)
 - [How Language Shapes the Way We Think | Lera Boroditsky | TED](https://www.youtube.com/watch?v=RKK7wGAYP6k)
+  これ面白かった！科学というか、現象論はそもそもたくさんの人間を実験できないものだと思うけど。　まあ、言語はたくさん喋れてもいい気がしてきた　人間の思考のpre training dataっぽいからね

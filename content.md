@@ -109,3 +109,4 @@
 - [the singularity is nearer](https://geohot.github.io//blog/)
   誰だろうね
 - [Personal Content Feed](https://ryuzokijima.com/personal-content-feed)
+- [How Language Shapes the Way We Think | Lera Boroditsky | TED](https://youtube.com/watch?v=RKK7wGAYP6k)

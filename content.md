@@ -117,3 +117,4 @@
 - [share.google](https://share.google/aimode/GIDfRI3vAI7ZCC68)
 - [数学](https://ryuzokijima.com/other/math/)
 - sizu.me/posts/01xs6s1fitf9/edit
+- personal content feedについてだけど、

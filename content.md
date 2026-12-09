@@ -118,3 +118,4 @@
 - [数学](https://ryuzokijima.com/other/math/)
 - sizu.me/posts/01xs6s1fitf9/edit
 - personal content feedについてだけど、
+- [David Lynch on Where Great Ideas Come From](https://youtube.com/watch?v=mFsBaa_MEzM)

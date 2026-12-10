@@ -119,3 +119,4 @@
 - sizu.me/posts/01xs6s1fitf9/edit
 - personal content feedについてだけど、
 - [David Lynch on Where Great Ideas Come From](https://youtube.com/watch?v=mFsBaa_MEzM)
+- [Does free will violate the laws of physics? | Sean Carroll](https://youtube.com/watch?v=rohgVwQ57uM)

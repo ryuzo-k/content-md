@@ -125,3 +125,4 @@
 - [マスク氏「ＡＩは全人類を合わせたより賢くなる」](https://youtube.com/watch?v=glj8VRr1QOo)
 - [Google Search](https://google.com/search?q=互換論（コンパティビリズム）&oq=互換論（コンパティビリズム）&gs_lcrp=EgZjaHJvbWUyBggAEEUYOdIBBzE0MmowajeoAgCwAgA&sourceid=chrome&source=chrome.ob&ie=UTF-8)
 - [Michio Kaku: Will Mankind Destroy Itself? | Big Think](https://youtube.com/watch?v=7NPC47qMJVg)
+- [The Physics of Extraterrestrial Civilizations : Official Website of Dr. Michio Kaku](https://mkaku.org/home/articles/the-physics-of-extraterrestrial-civilizations/)

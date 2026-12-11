@@ -129,3 +129,4 @@
 - [Our History](https://simonsfoundation.org/about/our-history/)
 - [The Acceleration of Addictiveness](https://paulgraham.com/addiction.html)
 - [Quantum Fields: The Real Building Blocks of the Universe - with David Tong](https://youtube.com/watch?v=zNVQfWC_evg)
+- [Olivia Dean: Tiny Desk Concert](https://youtube.com/watch?v=5-UCY71UzSM)

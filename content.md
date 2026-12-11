@@ -128,3 +128,4 @@
 - [The Physics of Extraterrestrial Civilizations : Official Website of Dr. Michio Kaku](https://mkaku.org/home/articles/the-physics-of-extraterrestrial-civilizations/)
 - [Our History](https://simonsfoundation.org/about/our-history/)
 - [The Acceleration of Addictiveness](https://paulgraham.com/addiction.html)
+- [Quantum Fields: The Real Building Blocks of the Universe - with David Tong](https://youtube.com/watch?v=zNVQfWC_evg)

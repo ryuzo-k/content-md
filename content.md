@@ -127,3 +127,4 @@
 - [Michio Kaku: Will Mankind Destroy Itself? | Big Think](https://youtube.com/watch?v=7NPC47qMJVg)
 - [The Physics of Extraterrestrial Civilizations : Official Website of Dr. Michio Kaku](https://mkaku.org/home/articles/the-physics-of-extraterrestrial-civilizations/)
 - [Our History](https://simonsfoundation.org/about/our-history/)
+- [The Acceleration of Addictiveness](https://paulgraham.com/addiction.html)

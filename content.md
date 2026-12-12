@@ -133,3 +133,4 @@
 - [So You Want to Become a Physicist? : Official Website of Dr. Michio Kaku](https://mkaku.org/home/articles/so-you-want-to-become-a-physicist/)
 - [Welcome to Anthropic](https://youtube.com/watch?v=RgXOg5SzkWM)
 - [Sharif Shameem: 6.3 Astra recreated the original Sutro Baths in Blender.](https://x.com/sharifshameem/status/2131470229683548483)
+- [Sharif Shameem: I gave 6.3 Astra two prompts: the first was asking the model to recreate Sutro Baths. The second was telling it to keep…](https://x.com/sharifshameem/status/2131472455046930477)

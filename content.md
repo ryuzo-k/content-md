@@ -132,3 +132,4 @@
 - [Olivia Dean: Tiny Desk Concert](https://youtube.com/watch?v=5-UCY71UzSM)
 - [So You Want to Become a Physicist? : Official Website of Dr. Michio Kaku](https://mkaku.org/home/articles/so-you-want-to-become-a-physicist/)
 - [Welcome to Anthropic](https://youtube.com/watch?v=RgXOg5SzkWM)
+- [Sharif Shameem: 6.3 Astra recreated the original Sutro Baths in Blender.](https://x.com/sharifshameem/status/2131470229683548483)

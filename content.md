@@ -137,3 +137,4 @@
 - ja.wikipedia.org/wiki/エチカ_(スピノザ)
 - [Google Search](https://google.com/search?q=スピノザ&oq=スピノザ&gs_lcrp=EgZjaHJvbWUyBggAEEUYOTIICAEQRRgnGDsyDQgCEAAYgwEYsQMYgAQyBwgDEAAYgAQyBwgEEAAYgAQyBwgFEAAYgAQyBggGEEUYPTIGCAcQRRg80gEINDc0N2owajeoAgCwAgA&sourceid=chrome&source=chrome.ob&ie=UTF-8)
 - [Don’t fall into the determinism trap. Everything is, in fact, random | Lee Cronin](https://youtu.be/tyIY6JlmP7M)
+  みてないけどおもろそう？

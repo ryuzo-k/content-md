@@ -135,3 +135,4 @@
 - [Sharif Shameem: 6.3 Astra recreated the original Sutro Baths in Blender.](https://x.com/sharifshameem/status/2131470229683548483)
 - [Sharif Shameem: I gave 6.3 Astra two prompts: the first was asking the model to recreate Sutro Baths. The second was telling it to keep…](https://x.com/sharifshameem/status/2131472455046930477)
 - ja.wikipedia.org/wiki/エチカ_(スピノザ)
+- [Google Search](https://google.com/search?q=スピノザ&oq=スピノザ&gs_lcrp=EgZjaHJvbWUyBggAEEUYOTIICAEQRRgnGDsyDQgCEAAYgwEYsQMYgAQyBwgDEAAYgAQyBwgEEAAYgAQyBwgFEAAYgAQyBggGEEUYPTIGCAcQRRg80gEINDc0N2owajeoAgCwAgA&sourceid=chrome&source=chrome.ob&ie=UTF-8)

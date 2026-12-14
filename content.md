@@ -140,3 +140,4 @@
   みてないけどおもろそう？
 - [Harvard professor debunks the biggest exercise myths | Daniel Lieberman](https://www.youtube.com/watch?v=n6AwsVGJDOY)
   これめっちゃおもろそう
+- あんま思考に関係ないけど、

@@ -141,4 +141,5 @@
 - [Harvard professor debunks the biggest exercise myths | Daniel Lieberman](https://www.youtube.com/watch?v=n6AwsVGJDOY)
   これめっちゃおもろそう
 - あんま思考に関係ないけど、
-- これめっちゃおもろいwwwwwこのシリーズ1から見ていますwwwww
+- [夜通し氷を砕き　ついに昭和基地に「空気かげるだけで涙」【南極×自由研究＃4】(2023年7月21日)](https://www.youtube.com/watch?v=3NFeaH_v1mk)
+  これめっちゃおもろいwwwwwこのシリーズ1から見ていますwwwww

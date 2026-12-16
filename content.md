@@ -158,3 +158,4 @@
 - [Daniel Kahneman & Yuval Noah Harari in conversation](https://youtube.com/watch?v=7yhg7NmTeVg)
 - [Do You Have a Free Will?](https://youtube.com/watch?v=UebSfjmQNvs)
 - sizu.me/posts/zsvw7b0dao9z/edit
+- youtube.com/@ApertureThinking

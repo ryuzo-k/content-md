@@ -157,3 +157,4 @@
 - 彼の思想は「人類は生物学的なプログラム（遺伝子や本能）からどう自由になるか」というマクロな視点に立っています。
 - [Daniel Kahneman & Yuval Noah Harari in conversation](https://youtube.com/watch?v=7yhg7NmTeVg)
 - [Do You Have a Free Will?](https://youtube.com/watch?v=UebSfjmQNvs)
+- sizu.me/posts/zsvw7b0dao9z/edit

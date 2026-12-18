@@ -159,3 +159,4 @@
 - [Do You Have a Free Will?](https://youtube.com/watch?v=UebSfjmQNvs)
 - sizu.me/posts/zsvw7b0dao9z/edit
 - youtube.com/@ApertureThinking
+- [Steve Jobs on Failure](https://youtube.com/watch?v=zkTf0LmDqKI)

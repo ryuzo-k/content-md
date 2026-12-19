@@ -160,3 +160,4 @@
 - sizu.me/posts/zsvw7b0dao9z/edit
 - youtube.com/@ApertureThinking
 - [Steve Jobs on Failure](https://youtube.com/watch?v=zkTf0LmDqKI)
+- youtube.com/@steve_cutts

@@ -162,3 +162,4 @@
 - [Steve Jobs on Failure](https://youtube.com/watch?v=zkTf0LmDqKI)
 - youtube.com/@steve_cutts
 - [How to Speak](https://youtube.com/watch?v=Unzc731iCUY)
+- [Supernormal Stimuli reptile brain comic - Stuart McMillen comics](https://stuartmcmillen.com/comic/supernormal-stimuli/#page-23)

@@ -163,3 +163,4 @@
 - youtube.com/@steve_cutts
 - [How to Speak](https://youtube.com/watch?v=Unzc731iCUY)
 - [Supernormal Stimuli reptile brain comic - Stuart McMillen comics](https://stuartmcmillen.com/comic/supernormal-stimuli/#page-23)
+- netflix.com/search?q=hayao%20&jbv=81946538

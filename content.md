@@ -165,3 +165,4 @@
 - [Supernormal Stimuli reptile brain comic - Stuart McMillen comics](https://stuartmcmillen.com/comic/supernormal-stimuli/#page-23)
 - netflix.com/search?q=hayao%20&jbv=81946538
 - [米林宏昌: はじめて演出をやるときに、宮崎監督と鈴木プロデューサーにそろって言われたのが「官能的に描け」ということだった。](https://x.com/MaroYonebayashi/status/1895057577584795850)
+- [米林宏昌: 宮崎監督からはじめに言われたことは、「官能的に描く」ことと、「調べるな」ということ。](https://x.com/MaroYonebayashi/status/1287768710908805120)

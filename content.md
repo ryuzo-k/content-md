@@ -166,3 +166,4 @@
 - netflix.com/search?q=hayao%20&jbv=81946538
 - [米林宏昌: はじめて演出をやるときに、宮崎監督と鈴木プロデューサーにそろって言われたのが「官能的に描け」ということだった。](https://x.com/MaroYonebayashi/status/1895057577584795850)
 - [米林宏昌: 宮崎監督からはじめに言われたことは、「官能的に描く」ことと、「調べるな」ということ。](https://x.com/MaroYonebayashi/status/1287768710908805120)
+- [米津玄師「地球儀」× 宮﨑駿「君たちはどう生きるか」Kenshi Yonezu - Spinning Globe (Hayao Miyazaki, The Boy and The Heron)](https://youtube.com/watch?v=abKcYyQ1V7Y)

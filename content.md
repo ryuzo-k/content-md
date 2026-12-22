@@ -169,3 +169,4 @@
 - [米津玄師「地球儀」× 宮﨑駿「君たちはどう生きるか」Kenshi Yonezu - Spinning Globe (Hayao Miyazaki, The Boy and The Heron)](https://youtube.com/watch?v=abKcYyQ1V7Y)
 - [ノーラン監督史上No.1！超大作『オデュッセイア』藤村シシンさん解説映像＜前編＞](https://youtube.com/watch?v=SCnV-ispP3Y&t=391s)
 - [【特別企画】宮崎監督と米林監督のエピソード　#233](https://youtu.be/ti0Zz2SgOCs?si=swiXBTllLtwT7Qr7)
+- [【宮崎駿の違和感】「彼の人生の辛い最終章が見える」今回の復活は失敗かもしれない【岡田斗司夫 切り抜き サイコパス ジブリ アニメ】](https://youtube.com/watch?v=C-nC8I20oBY)

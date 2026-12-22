@@ -171,3 +171,4 @@
 - [【特別企画】宮崎監督と米林監督のエピソード　#233](https://youtu.be/ti0Zz2SgOCs?si=swiXBTllLtwT7Qr7)
 - [【宮崎駿の違和感】「彼の人生の辛い最終章が見える」今回の復活は失敗かもしれない【岡田斗司夫 切り抜き サイコパス ジブリ アニメ】](https://youtube.com/watch?v=C-nC8I20oBY)
 - [【養老孟司の公式チャンネル】「養老孟司×ヤマザキマリ」＃3](https://youtu.be/8FUoo0vv75o)
+  やまざきまりってだれ

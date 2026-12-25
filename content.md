@@ -176,3 +176,4 @@
 - [【ラピュタ②】コレ…観客にワザと罪悪感を植え付けてます。なぜ、そんなモノを描く必要があった？【ジブリ/岡田斗司夫/切り抜き/サイコパスおじさん】](https://youtube.com/watch?v=8spt30_VM-U)
 - [【ラピュタ②】コレ…観客にワザと罪悪感を植え付けてます。なぜ、そんなモノを描く必要があった？【ジブリ/岡田斗司夫/切り抜き/サイコパスおじさん】](https://youtube.com/watch?v=8spt30_VM-U)
 - youtube.com/watch?v=6g0HKHUMsZo
+- [Amazon.co.jp](https://amazon.co.jp/終わらない人-宮﨑駿-DVD/dp/B06XW96YT8)

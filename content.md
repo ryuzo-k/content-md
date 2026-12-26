@@ -183,3 +183,4 @@
 - [Joe Hisaishi - Merry-Go-Round of Life (from Howl’s Moving Castle)](https://youtube.com/watch?v=f7SS57LFPco)
 - feynmanlectures.caltech.edu/I_01.html
 - [La-Di-da-Di](https://youtube.com/watch?v=taBFnWMSeAc)
+- [Avicii - Freak (Lyric Video) ft. Bonn](https://youtube.com/watch?v=Jc2xfYuLWgE)

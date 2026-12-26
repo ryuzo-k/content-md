@@ -182,3 +182,4 @@
 - amazon.co.jp/プロフェッショナル-仕事の流儀スペシャル-宮崎-駿の仕事-DVD/dp/B001JIDW2A
 - [Joe Hisaishi - Merry-Go-Round of Life (from Howl’s Moving Castle)](https://youtube.com/watch?v=f7SS57LFPco)
 - feynmanlectures.caltech.edu/I_01.html
+- [La-Di-da-Di](https://youtube.com/watch?v=taBFnWMSeAc)

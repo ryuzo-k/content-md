@@ -184,3 +184,4 @@
 - feynmanlectures.caltech.edu/I_01.html
 - [La-Di-da-Di](https://youtube.com/watch?v=taBFnWMSeAc)
 - [Avicii - Freak (Lyric Video) ft. Bonn](https://youtube.com/watch?v=Jc2xfYuLWgE)
+- [Entrepreneur: This 28-Year-Old AI Billionaire Says Teens Should Spend ‘All’ of Their Time Learning One Skill](https://x.com/Entrepreneur/status/2136809856598184068)

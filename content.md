@@ -185,3 +185,4 @@
 - [La-Di-da-Di](https://youtube.com/watch?v=taBFnWMSeAc)
 - [Avicii - Freak (Lyric Video) ft. Bonn](https://youtube.com/watch?v=Jc2xfYuLWgE)
 - [Entrepreneur: This 28-Year-Old AI Billionaire Says Teens Should Spend ‘All’ of Their Time Learning One Skill](https://x.com/Entrepreneur/status/2136809856598184068)
+- [Google Search](https://google.com/search?q=ミヒャエルエンデ+モモ&oq=ミヒャエル円で&gs_lcrp=EgZjaHJvbWUqCwgCEAAYChgLGIAEMgYIABBFGDkyCwgBEAAYBBgKGIAEMgsIAhAAGAoYCxiABDILCAMQABgKGAsYgAQyCwgEEAAYChgLGIAEMgsIBRAAGAoYCxiABDILCAYQABgKGAsYgAQyCwgHEAAYChgLGIAEMgsICBAAGAoYCxiABDILCAkQABgKGAsYgATSAQg1MDE0ajBqN6gCALACAA&sourceid=chrome&source=chrome.ob&ie=UTF-8)

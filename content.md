@@ -189,3 +189,4 @@
 - [日本の"ワビサビ"について熱く語るデル・トロ監督 | ギレルモ・デル・トロのモンスター美学 | Netflix Japan](https://youtube.com/watch?v=u12hI-VJ6cc)
 - [よい子のれきしアニメ おおきなカブ(株)](https://youtube.com/watch?v=uqeU5a6YgCs)
 - [Lice study dates first clothing at 170,000 years](https://floridamuseum.ufl.edu/science/lice-study-dates-first-clothing-at-170000-years/)
+- [The Barefoot Professor: by Nature Video](https://youtube.com/watch?v=7jrnj-7YKZE)

@@ -188,3 +188,4 @@
 - [Google Search](https://google.com/search?q=ミヒャエルエンデ+モモ&oq=ミヒャエル円で&gs_lcrp=EgZjaHJvbWUqCwgCEAAYChgLGIAEMgYIABBFGDkyCwgBEAAYBBgKGIAEMgsIAhAAGAoYCxiABDILCAMQABgKGAsYgAQyCwgEEAAYChgLGIAEMgsIBRAAGAoYCxiABDILCAYQABgKGAsYgAQyCwgHEAAYChgLGIAEMgsICBAAGAoYCxiABDILCAkQABgKGAsYgATSAQg1MDE0ajBqN6gCALACAA&sourceid=chrome&source=chrome.ob&ie=UTF-8)
 - [日本の"ワビサビ"について熱く語るデル・トロ監督 | ギレルモ・デル・トロのモンスター美学 | Netflix Japan](https://youtube.com/watch?v=u12hI-VJ6cc)
 - [よい子のれきしアニメ おおきなカブ(株)](https://youtube.com/watch?v=uqeU5a6YgCs)
+- [Lice study dates first clothing at 170,000 years](https://floridamuseum.ufl.edu/science/lice-study-dates-first-clothing-at-170000-years/)
